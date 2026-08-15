@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f1117;
+  color: #e5e7eb;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 22px;
+}
+
+.app-header p {
+  margin: 0 0 24px 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.app-body {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.chart-section {
+  flex: 1;
+  min-width: 400px;
+}
+
+.chart-card {
+  background: #161a23;
+  border: 1px solid #262b36;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.chart-header h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.normal {
+  background: #14532d;
+  color: #86efac;
+}
+
+.status-badge.anomaly {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
